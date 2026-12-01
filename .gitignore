@@ -1,0 +1,16 @@
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Temporales y salida
+tmp/
+temp/
+*.log
+
+# Node (si aparece más adelante)
+node_modules/
+dist/
+build/
