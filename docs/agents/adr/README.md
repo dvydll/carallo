@@ -20,3 +20,4 @@ ADR-NNN-titulo-descriptivo.md
 | ID | Título | Fecha | Estado |
 |----|--------|-------|--------|
 | `ADR-001` | Modelo de ramas y alcance documental de `carallo` | 2026-12-01 | Aceptado (GATE 1b aprobado) |
+| `ADR-002` | Despliegue estático de la demo en Cloudflare Pages | 2026-12-01 | Aceptado (GATE 1b aprobado) |

@@ -41,3 +41,4 @@ ISSUE-002-demo-fuentes.md
 | ID | Descripción | Estado | Fecha |
 |----|-------------|--------|-------|
 | `ISSUE-001` | Adaptar la estructura inicial a `carallo` | Resuelto — commit de cierre creado tras GATE 3 | 2026-12-01 |
+| `ISSUE-002` | Despliegue estático de la demo en Cloudflare Pages | Resuelto en local; publicación pendiente | 2026-12-01 |

@@ -27,3 +27,4 @@ RESEARCH-NNN-descripcion-corta.md
 | ID | Título | Fecha | Estado | Ref. Issue |
 |----|--------|-------|--------|------------|
 | `RESEARCH-001` | Estado inicial y coherencia de la estructura de `carallo` | 2026-12-01 | GATE 1 aprobado | `ISSUE-001` |
+| `RESEARCH-002` | Opciones de despliegue estático para la demo | 2026-12-01 | GATE 1 aprobado | `ISSUE-002` |
