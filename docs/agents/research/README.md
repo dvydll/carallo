@@ -28,3 +28,4 @@ RESEARCH-NNN-descripcion-corta.md
 |----|--------|-------|--------|------------|
 | `RESEARCH-001` | Estado inicial y coherencia de la estructura de `carallo` | 2026-12-01 | GATE 1 aprobado | `ISSUE-001` |
 | `RESEARCH-002` | Opciones de despliegue estático para la demo | 2026-12-01 | GATE 1 aprobado | `ISSUE-002` |
+| `RESEARCH-003` | Arranque por hash y numeración de secciones en la demo | 2026-12-02 | GATE 1 aprobado | `ISSUE-003` |

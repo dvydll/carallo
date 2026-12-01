@@ -30,3 +30,4 @@ PLAN-NNN-descripcion-corta.md
 |----|--------|-------|--------|------------|
 | `PLAN-001` | Adaptar la estructura inicial a `carallo` | 2026-12-01 | Aplicado — commit de cierre creado tras GATE 3 | `ISSUE-001` |
 | `PLAN-002` | Desplegar la demo en Cloudflare Pages | 2026-12-01 | Aplicado en local (GATE 3 aprobado) | `ISSUE-002` |
+| `PLAN-003` | Corregir el arranque y la numeración de la demo | 2026-12-02 | Aplicado — commit de cierre tras GATE 3 | `ISSUE-003` |

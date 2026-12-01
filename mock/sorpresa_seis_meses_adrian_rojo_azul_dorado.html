@@ -915,8 +915,8 @@ html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   <div class="message-panel" id="note6">Por si hoy las cosas no salen como esperabas, por si estás cansado o empiezas a dudar de ti: no tienes que poder con todo a la vez. Ojalá pudieras verte un momento con mis ojos y entender lo mucho que vales. Yo creo en ti, Adri, también en esos días en los que a ti te cuesta hacerlo. Y no tienes que demostrarme nada para que esté orgullosa de ti.</div>
  </div>
 </section>
-<section class="section">
- <div class="section-head"><div class="section-no">04 / POR SI LO OLVIDAS</div><div><h2 class="section-title">Cosas que quiero que <em>sepas.</em></h2><p class="section-desc">No hace falta una fecha especial para recordarte todo esto.</p></div></div>
+<section class="section" id="sepas">
+ <div class="section-head"><div class="section-no">05 / POR SI LO OLVIDAS</div><div><h2 class="section-title">Cosas que quiero que <em>sepas.</em></h2><p class="section-desc">No hace falta una fecha especial para recordarte todo esto.</p></div></div>
  <div class="feelings-grid">
   <div class="feeling"><div class="num">01 — CARE</div><p>Me encanta cómo me cuidas incluso cuando tú también tienes un día complicado.</p></div>
   <div class="feeling"><div class="num">02 — TRUST</div><p>Gracias por tener paciencia conmigo y por intentar entenderme.</p></div>
@@ -1001,8 +1001,7 @@ function showToast(t){const el=document.getElementById('toast');el.textContent=t
 <script>
 (function(){
 const secs=[...document.querySelectorAll('.hero, main > .section')];
-const names=secs.map((el,i)=>{const n=el.querySelector('.section-no');return i===0?'Inicio':(n?n.textContent.split('/').pop().trim():'Final');});
-names[names.length-1]='Final';
+const metas=secs.map((el,i)=>{const n=el.querySelector('.section-no');if(n){const [num,...rest]=n.textContent.split('/');return {num:num.trim(),name:rest.join('/').trim()};}return {num:'♡',name:i===0?'Inicio':'Final'};});
 const prev=document.getElementById('prevSector'),next=document.getElementById('nextSector'),label=document.getElementById('sectorLabel');
 const links=[...document.querySelectorAll('.nav a')];
 const origScroll=Element.prototype.scrollIntoView;
@@ -1012,7 +1011,7 @@ function setPage(i,keepScroll){
   if(i<0||i>=secs.length)return;
   secs.forEach((el,k)=>el.classList.toggle('page-active',k===i));
   cur=i;
-  label.innerHTML=String(i+1).padStart(2,'0')+' / '+String(secs.length).padStart(2,'0')+'<small>'+names[i]+'</small>';
+  label.innerHTML=metas[i].num+'<small>'+metas[i].name+'</small>';
   prev.disabled=i===0;next.disabled=i===secs.length-1;
   links.forEach(a=>a.classList.toggle('active',!!secs[i].id&&a.getAttribute('href')==='#'+secs[i].id));
   if(!keepScroll)window.scrollTo({top:0,behavior:'instant'});
@@ -1029,8 +1028,9 @@ links.forEach(a=>a.addEventListener('click',e=>{
   const id=a.getAttribute('href').slice(1);const k=secs.findIndex(s=>s.id===id);
   if(k>-1){e.preventDefault();setPage(k);}
 }));
-const h=location.hash.slice(1);const start=Math.max(0,secs.findIndex(s=>s.id===h));
-setPage(start,true);
+const h=location.hash.slice(1);
+const start=h?secs.findIndex(s=>s.id===h):-1;
+setPage(start<0?0:start,true);
 })();
 </script>
 <script>
